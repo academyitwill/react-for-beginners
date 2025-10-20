@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.js": "/react-for-beginners-cra/static/js/main.1c020fef.js",
-    "index.html": "/react-for-beginners-cra/index.html",
-    "main.1c020fef.js.map": "/react-for-beginners-cra/static/js/main.1c020fef.js.map"
+    "main.js": "/react-for-beginners/static/js/main.1c020fef.js",
+    "index.html": "/react-for-beginners/index.html",
+    "main.1c020fef.js.map": "/react-for-beginners/static/js/main.1c020fef.js.map"
   },
   "entrypoints": [
     "static/js/main.1c020fef.js"
